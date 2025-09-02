@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Astrology</title>
+  <!--css-->
+  <link rel="stylesheet" href="./css/index.css" />
+  <!--boostrap css-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <!--icons-->
+  <link rel="stylesheet" type="text/css"
+    href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" type="text/css"
+    href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!--fonts-->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto+Serif:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:wght@400;500;600;700&display=swap" rel="stylesheet"> -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,&display=swap"
+    rel="stylesheet" /> -->
+
+  <!--swiper-->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg d-none d-xl-block">
+    <div class="container d-flex justify-content-between align-items-center">
+      <!-- Logo -->
+      <a class="navbar-brand " href="./index.html">
+        <img src="./images/logo.png" alt="Logo"  class="logo">
+      </a>
+
+      <!-- Navigation Links -->
+      <div class="collapse navbar-collapse show" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Services
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="./AstrologyReading.html">Astrology Reading</a></li>
+                            <li><a class="dropdown-item" href="./Kundhli.html">Kundli Matching</a></li>
+                            <li><a class="dropdown-item" href="./Vastu.html">Vastu Consultation</a></li>
+                            <li><a class="dropdown-item" href="./Gemstone.html">Gemstone Consultation</a></li>
+                            <li><a class="dropdown-item" href="./Tarot.html">Tarot & Psychic Guidance</a></li>
+                            <li><a class="dropdown-item" href="./Numerology.html">Numerology</a></li>
+          </ul>
+        </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/about.html">E-Pooja</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="/Kundhli.html">Kundli Matching</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/article.html">Articles</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/about.html">About us</a>
+          </li>
+           <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Eng
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Hindi</a></li>
+            <li><a class="dropdown-item" href="#">Telgu</a></li>
+          </ul>
+        </li>
+        </ul>
+      </div>
+
+      <!-- Register Button -->
+     <button class="register-btn" onclick="window.location.href='contact_us.html'">
+  Contact Us
+</button>
+    </div>
+  </nav>
+  <!-- ----------------For mobile header-------------------- -->
+  <nav class="navbar navbar-expand-lg navbar-dark   d-block d-xl-none">
+    <div class="container d-flex justify-content-between align-items-center">
+
+      <!-- Logo -->
+      <a class="navbar-brand" href="./index.html">
+        <img src="./images/logo.png" alt="Logo" width="50" class="logo">
+      </a>
+
+      <!-- Hamburger Toggle Button (Mobile Only) -->
+      <button class="navbar-toggler d-lg-none bg-dark" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navigation Links (Mobile Only) -->
+      <div class="collapse navbar-collapse d-lg-none" id="navbarNav">
+        <ul class="navbar-nav text-center w-100 px-3">
+          <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Services
+          </a>
+          <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="./AstrologyReading.html">Astrology Reading</a></li>
+                            <li><a class="dropdown-item" href="./Kundhli.html">Kundli Matching</a></li>
+                            <li><a class="dropdown-item" href="./Vastu.html">Vastu Consultation</a></li>
+                            <li><a class="dropdown-item" href="./Gemstone.html">Gemstone Consultation</a></li>
+                            <li><a class="dropdown-item" href="./Tarot.html">Tarot & Psychic Guidance</a></li>
+                            <li><a class="dropdown-item" href="./Numerology.html">Numerology</a></li>
+          </ul>
+        </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/about.html">E-Pooja</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="/Kundhli.html">Kundli Matching</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/article.html">Articles</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/about.html">About us</a>
+          </li>
+           <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Eng
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Hindi</a></li>
+            <li><a class="dropdown-item" href="#">Telgu</a></li>
+          </ul>
+        </li>
+          <li class="nav-item mb-4">
+           <button class="register-btn" onclick="window.location.href='contact_us.html'">
+           Contact Us
+          </button>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+  <!-- ---------------------------------Hero Section-------------------------------------------->
+   <section class="hero-section">
+     <video autoplay muted loop playsinline class="hero-video">
+    <source src="./images/AO video (3).mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="row align-items-center">
+        
+        <!-- Left Content -->
+        <div class="col-md-7 hero-content">
+          <h1 class="hero-title">Unlock the <br> Secrets of Your Stars</h1>
+          <p class="hero-text">
+            Astrology has guided civilizations for centuries, offering insights into life, destiny, and the unseen forces that shape existence. Annup Occult is dedicated to bringing the wisdom of ancient astrological science into the modern world, helping individuals find clarity, direction, and harmony.
+
+          </p>
+          <div class="d-flex gap-3 mt-5">
+            <button class="btn btn-custom btn-primary-custom">Talk To Astrologer</button>
+            <button class="btn btn-custom btn-outline-custom">Chat with Astrologer</button>
+          </div>
+        </div>
+
+        <!-- Right Image -->
+        <div class="col-md-5 text-center hero-image">
+          <img src="./images/astrology.png" alt="Astrologer"height="70%">
+        </div>
+      </div>
+    </div>
+  </section>
+
+   <!--------------------------------------Section2------------------------------------------>
+    <section class="consultation-section">
+    <div class="container">
+      <div class="row align-items-center">
+        
+        <!-- Left Image -->
+        <div class="col-12 col-xl-5 text-center consultation-image mb-4 mb-md-0">
+          <img src="./images/Group 1060.png" alt="Astrologer with Zodiac">
+        </div>
+
+        <!-- Right Content -->
+        <div class="col-12 col-xl-7">
+          <h2 class="consultation-title">
+            Recognized Worldwide for Excellence in <br>
+            <span>Astrology and Vastu</span> Consultation
+          </h2>
+          <p class="consultation-text">
+            Annup Occult stands as a trusted name in the field of astrology and occult sciences. The vision is rooted in decoding cosmic patterns and providing meaningful guidance to those seeking answers. With a strong foundation in Vedic astrology, numerology, and occult practices, the platform links ancient wisdom with contemporary needs. Every prediction and consultation is based on thorough research, traditional methods, and a holistic approach.
+
+          </p>
+          <p class="consultation-text">
+           With decades of experience and a global clientele, our astrology and Vastu consultations have helped thousands of individuals, families, and businesses find clarity, balance, and success. Known for precise predictions, practical advice, and a deep understanding of ancient sciences, we bring a personalized and solution-oriented approach to every consultation.
+           Whether you’re seeking answers about your love life, career, health, or home energy, our expert guidance combines Vedic wisdom with real-world application. Clients worldwide trust us for our integrity, insight, and dedication to creating lasting positive change.
+
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Extra Bottom Paragraph -->
+      <div class="row mt-4">
+        <div class="col-12">
+          <p class="consultation-text">
+            Whether you’re seeking answers about your love life, career, health, or home energy, our expert guidance combines Vedic wisdom with real-world application. Clients worldwide trust us for our integrity, insight, and dedication to creating lasting positive change. Each consultation is designed to uncover the root of concerns, offer practical remedies, and empower individuals to take decisive steps toward success and well-being. Through a blend of Vedic astrology, Vastu, numerology, and occult practices, the guidance delivered is not only insightful but also actionable. 
+
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-----------------------------------------Section2------------------------------------------------------- -->
+  <section class="stats-section text-center">
+    <div class="container">
+      <div class="row">
+        
+        <!-- Stat 1 -->
+        <div class="col-md-4 mb-4">
+          <h2 class="stat-number">10+</h2>
+          <p class="stat-text">Total Astrologers</p>
+        </div>
+        
+        <!-- Stat 2 -->
+        <div class="col-md-4 mb-4">
+          <h2 class="stat-number">1326 <span style="font-size:22px; font-weight:500;">Million Minutes</span></h2>
+          <p class="stat-text">Total Chat/Call minutes</p>
+        </div>
+        
+        <!-- Stat 3 -->
+        <div class="col-md-4 mb-4">
+          <h2 class="stat-number">99.6 <span style="font-size:22px; font-weight:500;">Million</span></h2>
+          <p class="stat-text">Total Customers</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+<!-- -----------------------------------Sectio3------------------------------------------------------->
+  <section class="services-section">
+    <div class="container">
+      <h2>Our Services</h2>
+      <p>
+       From detailed horoscope readings and career guidance to relationship compatibility, numerology, and occult remedies, each service draws on ancient wisdom and modern understanding.
+
+      </p>
+
+<div class="row g-4">
+  <div class="col-1"></div> <!-- Left spacing -->
+
+  <div class="col-10">
+    <div class="row g-4 d-flex justify-content-center">
+      
+      <!-- Card 1 -->
+      <div class="col-md-4">
+        <div class="service-card">
+          <img src="./images/serv5 (1).png" alt="Astrology Reading" width="90%" height="280" >
+        </div>
+        <h4 class="text-center mt-4">Astrology Reading</h4>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-4">
+        <div class="service-card">
+          <img src="./images/serv5 (5).png" alt="Kundli Matching" width="100%" height="280">
+        </div>
+        <h4 class="text-center mt-4">Kundli Matching</h4>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-4">
+        <div class="service-card">
+          <img src="./images/serv5 (4).png" alt="Vastu Consultation" width="90%" height="280">
+        </div>
+        <h4 class="text-center mt-4">Vastu Consultation</h4>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-md-4">
+        <div class="service-card">
+          <img src="./images/serv5 (3).png" alt="Vastu Consultation" width="90%" height="280">
+        </div>
+        <h4 class="text-center mt-4">Gemstone Consultation</h4>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="col-md-4">
+        <div class="service-card">
+          <img src="./images/serv5 (2).png" alt="Vastu Consultation" width="90%" height="280">
+        </div>
+        <h4 class="text-center mt-4">Tarot & Psychic Guidance</h4>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="col-md-4">
+        <div class="service-card">
+          <img src="./images/serv6.png" alt="Vastu Consultation" width="88%" height="280">
+        </div>
+        <h4 class="text-center mt-4">Numerology</h4>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="col-1"></div> <!-- Right spacing -->
+</div>
+    </div>
+  </section>
+<!------------------------------------Faq---------------------------------------------------->
+<section class="faq-section">
+  <div class="container">
+    <h2 class="text-center mb-4">Frequently <span>Asked Questions?</span></h2>
+    
+    <div class="row justify-content-center mt-5">
+      <div class="col-12 col-md-10 col-lg-10 faqs-accordion ">
+        
+        <div class="accordion accordion-flush a12 " id="accordionFlushExample">
+          <div class="accordion-item ">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                What services does Annup Occult provide?
+
+              </button>
+            </h2>
+            <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+              <div class="accordion-body">
+               Annup Occult offers astrology consultations, horoscope readings, career and finance guidance, relationship compatibility analysis, numerology, and occult solutions designed to bring clarity and balance to life.
+
+
+              </div>
+            </div>
+          </div>
+          
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                Are the consultations confidential?
+
+              </button>
+            </h2>
+            <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+              <div class="accordion-body">
+               Yes. All consultations at Annup Occult are conducted with complete confidentiality, ensuring personal details and discussions remain private and secure.
+
+              </div>
+            </div>
+          </div>
+          
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+               Can astrology help in making career or financial decisions?
+              </button>
+            </h2>
+            <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+              <div class="accordion-body">
+           Yes. Career and finance consultations analyse planetary influences to identify opportunities, challenges, and favourable periods, offering practical guidance for professional and financial growth.
+
+              </div>
+            </div>
+          </div>
+          
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseFour" aria-expanded="false" aria-controls="flush-collapseFour">
+                What is the benefit of numerology and name correction?
+
+              </button>
+            </h2>
+            <div id="flush-collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+              <div class="accordion-body">
+                Numerology reveals the hidden vibrations of numbers that impact destiny. Name correction aligns personal energy with positive cosmic frequencies, enhancing success, relationships, and overall well-being.
+
+              </div>
+            </div>
+          </div>
+        </div> <!-- accordion -->
+        
+      </div>
+    </div>
+  </div>
+</section>
+   <!---------------------------------------------------Footer---------------------------------- -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        
+        <!-- Logo & Description -->
+        <div class="col-12 col-xl-5 footer-logo">
+          <img src="./images/logo.png" alt="Logo">
+          <p>
+           Explore horoscope readings, numerology, compatibility analysis, career guidance, and spiritual solutions to align with cosmic energies.
+
+          </p>
+        </div>
+
+        <!-- Navigation -->
+        <div class="col-12 col-xl-2 mt-5">
+          <h5>NAVIGATOR</h5>
+          <ul class="list-unstyled">
+             <li class="mb-2"><a href="#">Home</a></li>
+  <li class="mb-2"><a href="#">About Us</a></li>
+  <li class="mb-2"><a href="#">Services</a></li>
+  <li class="mb-2"><a href="#">Gallery</a></li>
+  <li class="mb-2"><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="col-12 col-xl-3 mt-5">
+          <h5>CONTACT US</h5>
+          <p>Email: <a href="mailto:treecutting37@gmail.com">treecutting37@gmail.com</a></p>
+          <p>Phone: +91 76493 45678</p>
+          <p>43 sector, Gurugram<br>Haryana, 122002</p>
+        </div>
+
+        <!-- Social Icons -->
+        <div class="col-12 col-xl-2 mt-5">
+          <h5>FOLLOW US</h5>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom -->
+      <div class="footer-bottom">
+        © 2025 Astrology | All rights reserved
+      </div>
+    </div>
+  </footer>
+
+  <!--script-->
+
+  <!--bootstrap js-->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+    <!-- <script src="./js/index.js"></script> -->
+    
+  </body>
+  </html>
+  

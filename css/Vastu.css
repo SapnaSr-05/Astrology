@@ -1,0 +1,743 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color1: #16453B;
+    --color2: #000000;
+    --color3: #366D33;
+    --color4: #f6f6f6;
+    --color5: #F59321;
+    --poppins: "Poppins";
+
+}
+
+a {
+    text-decoration: none !important;
+    font-family: 'Poppins', sans-serif;
+}
+
+.navbar {
+
+  height:100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  justify-content: space-between;
+  padding-top: 1em;
+
+}
+.navbar-brand img {
+
+  height: 110px;
+  width: 135px;
+  object-fit: cover;
+}
+
+
+.navbar-nav .nav-link {
+    color: white;
+    margin: 0 18px;
+    font-weight: 400;
+    font-family: 'Poppins', sans-serif;
+    ;
+    font-size: 18px;
+    color: var(--color2)
+}
+
+.navbar-nav .nav-link.active {
+    color: var(--color5);
+    border-bottom: 3px solid var(--color5);
+}
+
+.contact-btn {
+    margin: 0 13px;
+    background-color: var(--color1);
+    font-weight: 500;
+    font-size: 16px;
+    color: white;
+    padding: 5px 20px;
+    align-items: center;
+    width: 150px;
+    height: 45px;
+    border-radius: 30px;
+    font-family: 'Poppins', sans-serif;
+
+}
+
+.contact-btn:hover {
+    background-color: var(--color1);
+    color: white;
+}
+.nav-item .dropdown-menu {
+  min-width: 100px;        
+  border-radius: 8px;     
+
+}
+
+.nav-item .dropdown-menu .dropdown-item {
+  font-size: 16px;          
+  
+}
+.navbar .nav-link.dropdown-toggle {
+  color: #000 !important;  
+}
+
+/* ----------------------------------Section1---------------------------------------------------*/
+  .vastu-section {
+      padding: 50px 0;
+    }
+    .vastu-title {
+      color:var(--color3);
+      font-weight: 600;
+      font-family: 'Roboto Serif', serif;
+      font-size: 35px;
+    }
+    .vastu-subtitle {
+      color:var(--color3);
+      margin-bottom: 20px;
+      font-size: 25px;
+      font-weight: 400;
+    font-family: 'Roboto Serif', serif;
+    }
+    .vastu-text {
+      font-size: 18px;
+      line-height: 1.8;
+      color:#000000;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 400;
+    }
+    .vastu-image img {
+      width: 100%;
+      border-radius: 15px;
+       object-fit: cover;
+    }
+    /* ----------------------------------Section3---------------------------------------------------*/
+   .vastu-benefits-section {
+      padding: 50px 0;
+    }
+    .vastu-benefits-title {
+      color:var(--color3);
+      font-weight: 400;
+      margin-bottom: 20px;
+      font-family: 'Roboto Serif', serif;
+      font-size: 25px;
+      margin-left: 1.8rem;
+    }
+    .vastu-benefits-list {
+     font-size: 18px;
+      line-height: 1.8;
+      color:#000000;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 400;
+        margin-left: 2rem;
+    }
+    .vastu-benefits-image img {
+      width: 100%;
+      border-radius: 15px;
+      object-fit: cover;
+    }
+        /* -------------------------------Section3-----------------------------------------------*/
+    .why-choose{
+      padding: 50px 0;
+    }
+    .why-choose .section-title {
+    font-size: 35px;
+    font-weight: 500;
+    color: var(--color3); 
+    font-family: 'Roboto Serif', serif;
+  }
+
+  .why-choose .section-subtitle {
+    max-width: 900px;
+    margin: 0 auto;
+    margin-top: 1rem;
+    font-size:18px;
+    color:black;
+    font-weight: 400;
+    font-family: 'Poppins', sans-serif;
+    
+  }
+  .choosebox1{
+    gap:2.2rem;
+  }
+  .choose-box {
+    background: linear-gradient(135deg, #0b0c0c, #347C33);
+    color:var(--color4);
+    padding: 40px 20px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 1.1rem;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+  }
+
+  .choose-box p{
+    font-weight: 400;
+    font-family: 'Poppins', sans-serif;
+  }
+/* -----------------------------------Faq----------------------------------------------*/
+.faq-section {
+  padding: 30px 0;
+  
+}
+.faq-section span{
+  color: var(--color3);
+}
+.faq-section h2,
+.faq-title {
+  text-align: center;
+  font-weight: 500;
+  margin-bottom: 25px; 
+  font-family: 'Roboto Serif', serif;
+  font-size: 40px;
+  margin-bottom: 2rem;
+}
+
+.faqs-accordion .accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 5px; 
+  --bs-accordion-color: var(--color2);
+  --bs-accordion-border-color:#00000080;
+  --bs-accordion-btn-padding-x: 0.8rem; 
+  --bs-accordion-btn-padding-y: 0.8rem; 
+  --bs-accordion-btn-color: var(--color2);
+  --bs-accordion-btn-icon-width: 1rem;
+  --bs-accordion-body-padding-x: 0.8rem;
+  --bs-accordion-body-padding-y: 0.8rem; 
+}
+
+.faqs-accordion .accordion-button {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 19px;
+  line-height: 24px;
+}
+
+
+.faqs-accordion .accordion-body {
+  font-weight: 400;
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  line-height: 24px;
+  
+}
+ .accordion-item {    
+  border: none;   
+  }
+
+/* --------------------------------Footer------------------------------- */
+.footer {
+  background-color:var(--color3);
+  color: #fff;
+  height: 60vh;
+  margin-top: 50px;
+}
+
+.footer-logo img {
+  max-width: 170px;
+  margin-bottom: 10px;
+}
+
+.footer p {
+  color:#FFFFFF;
+  max-width:400px;
+  font-size: 18px;
+  font-weight: 400;
+  font-family: 'Poppins', sans-serif;
+ 
+}
+
+.footer h5 {
+  font-weight: 500;
+  margin-bottom: 20px;
+  font-size: 16px;
+  font-family: 'Roboto Serif', serif;
+  color:#FFFFFF;
+}
+
+.footer a {
+  color:#FFFFFF;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.social-icons a {
+  font-size: 22px;
+  margin-right: 15px;
+  color:#FFFFFF;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #ddd;
+}
+
+.footer-bottom {
+  border-top: 1px solid #FFFFFF;
+  padding-top: 15px;
+  margin-top: 35px;
+  text-align: right;
+  font-size: 16px;
+  color:#FFFFFF;
+  font-weight: 400;
+  font-family: 'Poppins', sans-serif;
+}
+/*--------------------------- Resposive css------------------------- */
+/* header responsive */
+@media (max-width: 991.98px) {
+  .navbar {
+    position: relative; 
+    padding: 0.5em 1em;
+    height: auto;
+  }
+
+  .navbar-brand img {
+    height: 85px;
+    width: 110px;
+  }
+
+  .navbar-nav {
+    flex-direction: column;
+    align-items:center;
+  }
+
+  .navbar-nav .nav-link {
+    font-size: 17px;
+    margin: 10px 0;
+    text-align: center;
+    width: 100%;
+    color:var(--color2);
+  }
+
+  .register-btn {
+    width: 100%;
+    max-width: 220px;
+    height: 42px;
+    margin: 12px auto;
+    display: block;
+    font-size: 15px;
+  }
+  .navbar-collapse {
+  position: absolute;
+  top: 98px;
+  left: 0;
+  width: 100%;
+  background-color:var(--color4); 
+  z-index: 999;
+  } 
+  .navbar-collapse.show {
+  display: block;
+ 
+}
+ .navbar-toggler {
+  border: none; 
+   
+ }
+ .nav-item .dropdown-menu {
+    min-width: 80px;      
+  }
+
+  .nav-item .dropdown-menu .dropdown-item {
+    font-size: 17px;       
+  
+  }
+}
+/* --------------------Mobile------------------------ */
+@media (max-width: 575.98px) {
+  .navbar {
+    position: relative; 
+    /* padding: 0.5em 1em; */
+    height: 100%;
+     flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar-brand img {
+    height: 72px;
+    width: 90px;
+  }
+
+  .navbar-nav {
+    flex-direction: column;
+    align-items:flex-start;
+
+  }
+
+  .navbar-nav .nav-link {
+    font-size: 16px;
+    margin: 8px 0;
+    text-align:left;
+    width: 100%;
+    color:var(--color2);
+  }
+
+  .register-btn {
+    width: 100%;
+    max-width: 220px;
+    height: 40px;
+    margin: 10px auto;
+    display: block;
+    font-size: 15px;
+  }
+  .navbar-collapse {
+  position: absolute;
+  top: 98px;
+  left: 0;
+  width: 100%;
+  background-color:var(--color4); 
+  z-index: 999;
+  } 
+  .navbar-collapse.show {
+  display: block;
+ 
+}
+ .navbar-toggler {
+  border: none; 
+   
+ }
+ .nav-item .dropdown-menu {
+    min-width: 70%;      
+    border-radius: 0;     
+    border: none;
+    box-shadow: none;
+  }
+
+  .nav-item .dropdown-menu .dropdown-item {
+    font-size: 17px;      
+    /* padding: 12px 15px;  */
+    width: 100%;          
+    text-align: left;
+  }
+}
+/* -------------------------------------------Section4------------------------------------------------------ */
+@media (max-width: 575.98px) {
+  .why-choose {
+    margin-top: -60px; 
+    text-align: center;
+    padding: 0 12px;
+  }
+
+  .why-choose .section-title {
+    font-size: 24px;
+    line-height: 1.3;
+  }
+
+  .why-choose .section-subtitle {
+    font-size: 16px;
+    line-height: 1.5;
+    max-width: 100%;
+    margin-top: 0.8rem;
+    padding: 0 10px;
+  }
+
+  .choosebox1 {
+    gap: 1rem; 
+    flex-direction: column; 
+  }
+
+  .choose-box {
+    padding: 25px 15px;
+    font-size: 1rem;
+  }
+
+  .choose-box p {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+}
+/* ----------------------------------------------Section1--------------------------------------------------------------------- */
+@media (max-width: 575.98px) {
+  .vastu-section {
+    padding: 30px 0; 
+    text-align: center; 
+  }
+
+  .vastu-title {
+    font-size: 24px;
+    line-height: 1.3;
+  }
+
+  .vastu-subtitle {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+
+  .vastu-text {
+    font-size: 15px;
+    line-height: 1.6;
+    padding: 0 12px; 
+  }
+
+  .vastu-image img {
+    border-radius: 10px;
+    margin-top: 15px; 
+    height: auto;    
+    object-fit: contain;
+  }
+}
+/* -----------------------------------------Section2----------------------------------------------------- */
+@media (max-width: 575.98px) {
+  .vastu-benefits-section {
+    padding: 30px 0; 
+    text-align: center; 
+  }
+  
+  .vastu-benefits-title {
+    font-size: 20px;
+    margin-bottom: 15px;
+    margin-left: 0; 
+    margin-top: 10px;
+  }
+
+  .vastu-benefits-list {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-left: 0; 
+    padding: 0 15px; 
+    text-align: left; 
+  }
+
+  .vastu-benefits-image img {
+    border-radius: 10px;
+    margin-top: 15px;
+    height: 230px;    
+  }
+}
+/* -------------------------------------------Faq----------------------------------------------------- */
+@media (max-width: 575.98px) {
+  .faq-section {
+    padding: 20px 15px;
+  }
+
+  .faq-section h2,
+  .faq-title {
+    font-size: 26px;
+    margin-bottom: 20px;
+  }
+
+  .faqs-accordion .accordion-button {
+    font-size: 16px;
+    line-height: 22px;
+    padding: 0.6rem 0.8rem;
+  }
+
+  .faqs-accordion .accordion-body {
+    font-size: 14px;
+    line-height: 22px;
+  }
+
+  .faqs-accordion .accordion {
+    gap: 8px;
+  }
+}
+/* -----------------------------------------------------------Footer-----------------------------------------------------*/
+@media (max-width: 575.98px) {
+  .footer {
+    height: auto;
+    padding: 30px 20px;
+    text-align: center;
+  }
+
+  .footer-logo img {
+    max-width: 130px;
+    margin: 0 auto 15px;
+    display: block;
+  }
+
+  .footer p {
+    font-size: 16px;
+    max-width: 100%;
+    margin: 0 auto 15px;
+  }
+
+  .footer h5 {
+    font-size: 14px;
+    margin-top: 15px;
+  }
+
+  .social-icons {
+    margin: 10px 0;
+  }
+
+  .social-icons a {
+    font-size: 20px;
+    margin: 0 3px;
+  }
+
+  .footer-bottom {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 25px;
+  }
+}
+/* tablet devices */
+/* ------------------------------------------------------------------ */
+@media (min-width: 575.99px) and (max-width: 991.98px) {
+  .vastu-section {
+    padding: 35px 0;
+    text-align: center;
+  }
+
+  .vastu-title {
+    font-size: 28px;
+    margin-bottom: 8px;
+  }
+
+  .vastu-subtitle {
+    font-size: 20px;
+    margin-bottom: 15px;
+  }
+
+  .vastu-text {
+    font-size: 16px;
+    line-height: 1.6;
+    padding: 0 15px; 
+  }
+
+  .vastu-image img {
+    border-radius: 12px;
+    max-height: 300px; 
+  }
+}
+/* ------------------------------------------------------ */
+@media (min-width: 575.99px) and (max-width: 991.98px) {
+  .vastu-benefits-section {
+    padding: 35px 0;
+  }
+
+  .vastu-benefits-title {
+    font-size: 22px;
+    margin-bottom: 15px;
+    text-align: left;
+    margin-top: 20px;
+  }
+
+  .vastu-benefits-list {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-left: 1rem; 
+    
+  }
+
+  .vastu-benefits-image img {
+    border-radius: 12px;
+    max-height: 280px;
+  }
+}
+/* -------------------------------------------------------------------- */
+@media (min-width: 575.99px) and (max-width: 991.98px) {
+  .why-choose {
+    margin-top: 0; 
+  }
+
+  .why-choose .section-title {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  .why-choose .section-subtitle {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-top: 0.8rem;
+    padding: 0 15px;
+  }
+
+  .choosebox1 {
+    gap: 1.5rem; 
+  }
+
+  .choose-box {
+    padding: 25px 15px;
+    font-size: 1rem;
+    border-radius: 12px;
+  }
+
+  .choose-box p {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+}
+/* ---------------------------------------Faq----------------------------------------------- */
+@media (min-width: 575.99px) and (max-width: 991.98px) {
+
+  .faq-section {
+    padding: 20px 0; 
+  }
+
+  .faq-section h2,
+  .faq-title {
+    font-size: 30px;  
+    margin-bottom: 1.5rem;
+  }
+
+  .faqs-accordion .accordion-button {
+    font-size: 17px; 
+    line-height: 22px;
+    padding: 0.6rem 0.8rem;
+  }
+
+  .faqs-accordion .accordion-body {
+    font-size: 16px; 
+    line-height: 22px;
+  }
+
+  .faqs-accordion .accordion {
+    gap: 8px; 
+  }
+}
+/* --------------------------------------------Footer------------------------------------------------------ */
+@media (min-width: 575.99px) and (max-width: 991.98px) {
+  
+  .footer {
+    height: auto;            
+    text-align:center;     
+  }
+
+  .footer-logo img {
+    max-width: 140px;       
+    margin-bottom: 15px;
+  }
+
+  .footer p {
+    font-size: 16px;        
+    /* max-width: 100%;         */
+   margin: 0 auto;
+  }
+
+  .footer h5 {
+    font-size: 15px;
+    margin-bottom: 15px;
+  }
+
+  .footer a {
+    font-size: 15px;
+    display: inline-block;
+    margin-bottom: 8px;      
+  }
+
+  .social-icons {
+    margin-top: 15px;
+  }
+
+  .social-icons a {
+    font-size: 20px;
+    margin-right: 10px;
+  }
+
+  .footer-bottom {
+    text-align: center;     
+    font-size: 14px;
+    margin-top: 25px;
+  }
+}

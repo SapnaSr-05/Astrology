@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astrology</title>
+    <!--css-->
+    <link rel="stylesheet" href="./css/numerology.css" />
+    <!--boostrap css-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+    <!--icons-->
+    <link rel="stylesheet" type="text/css"
+        href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" type="text/css"
+        href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--fonts-->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto+Serif:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:wght@400;500;600;700&display=swap" rel="stylesheet"> -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,&display=swap"
+    rel="stylesheet" /> -->
+
+    <!--swiper-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg d-none d-xl-block">
+        <div class="container d-flex justify-content-between align-items-center">
+            <!-- Logo -->
+            <a class="navbar-brand text-white" href="./index.html">
+                <img src="./images/logo.png" alt="Logo" class="logo">
+            </a>
+
+            <!-- Navigation Links -->
+            <div class="collapse navbar-collapse show" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Services
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="./AstrologyReading.html">Astrology Reading</a></li>
+                            <li><a class="dropdown-item" href="./Kundhli.html">Kundli Matching</a></li>
+                            <li><a class="dropdown-item" href="./Vastu.html">Vastu Consultation</a></li>
+                            <li><a class="dropdown-item" href="./Gemstone.html">Gemstone Consultation</a></li>
+                            <li><a class="dropdown-item" href="./Tarot.html">Tarot & Psychic Guidance</a></li>
+                            <li><a class="dropdown-item" href="./Numerology.html">Numerology</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/about.html">E-Pooja</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="/Kundhli.html">Kundli Matching</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/article.html">Articles</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/about.html">About us</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Eng
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Hindi</a></li>
+                            <li><a class="dropdown-item" href="#">Telgu</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Register Button -->
+            <button class="contact-btn" onclick="window.location.href='contact_us.html'">
+                Contact Us
+            </button>
+        </div>
+    </nav>
+    <!-- ----------------For mobile header-------------------- -->
+    <nav class="navbar navbar-expand-lg navbar-dark d-block d-xl-none">
+        <div class="container d-flex justify-content-between align-items-center">
+
+            <!-- Logo -->
+            <a class="navbar-brand" href="./index.html">
+                <img src="./images/logo.png" alt="Logo" width="50" class="logo">
+            </a>
+
+            <!-- Hamburger Toggle Button (Mobile Only) -->
+            <button class="navbar-toggler d-lg-none bg-dark" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navigation Links (Mobile Only) -->
+            <div class="collapse navbar-collapse d-lg-none" id="navbarNav">
+                <ul class="navbar-nav text-center w-100 px-3">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Services
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="./AstrologyReading.html">Astrology Reading</a></li>
+                            <li><a class="dropdown-item" href="./Kundhli.html">Kundli Matching</a></li>
+                            <li><a class="dropdown-item" href="./Vastu.html">Vastu Consultation</a></li>
+                            <li><a class="dropdown-item" href="./Gemstone.html">Gemstone Consultation</a></li>
+                            <li><a class="dropdown-item" href="./Tarot.html">Tarot & Psychic Guidance</a></li>
+                            <li><a class="dropdown-item" href="./Numerology.html">Numerology</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/about.html">E-Pooja</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="/Kundhli.html">Kundli Matching</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/article.html">Articles</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/about.html">About us</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Eng
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Hindi</a></li>
+                            <li><a class="dropdown-item" href="#">Telgu</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item mb-4">
+                        <button class="contact-btn" onclick="window.location.href='contact_us.html'">
+                            Contact Us
+                        </button>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+   <!-----------------------------------------Section1------------------------------------------------- -->
+   <section class="numerology-section">
+    <div class="container">
+      <div class="row align-items-center">
+        
+        <!-- Left Content -->
+        <div class="col-12 col-xl-8">
+          <h2 class="numerology-title">Numerology</h2>
+          <h5 class="numerology-subtitle mt-3">Decoding the Hidden Power of Numbers</h5>
+          <p class="numerology-text">
+            Numbers are more than symbols for counting — they carry unique vibrations and energies 
+            that shape our lives. Numerology is the ancient study of these number patterns, revealing 
+            how your birth date and name influence your personality, strengths, challenges, and destiny.
+          </p>
+          <p class="numerology-text">
+            A Numerology reading offers deep insight into who you are, why certain patterns repeat in 
+            your life, and how you can align with your true path. By understanding the numbers connected 
+            to your life, you can make better decisions, enhance opportunities, and overcome challenges 
+            with clarity.
+          </p>
+        </div>
+
+        <!-- Right Image -->
+        <div class="col-12 col-xl-4 numerology-image">
+          <img src="./images/Frame 791.png" alt="Numerology" height="360px">
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!--------------------------------------Section2------------------------------------------------------->
+  <section class="reading-section">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <!-- Left Image -->
+      <div class="col-12 col-xl-4 mb-4 mb-md-0">
+        <img src="./images/Frame 792.png" alt="Numerology Image" height="350px;">
+      </div>
+
+      <!-- Right Content -->
+      <div class="col-12 col-xl-8">
+        <h3 class="reading-title">What Our Numerology Reading Includes:</h3>
+        <ul class="reading-list">
+          <li><b>Life Path Number Analysis</b> – Discover your core purpose and direction in life.</li>
+          <li><b>Destiny & Expression Numbers</b> – Understand your natural talents and potential.</li>
+          <li><b>Soul Urge Number</b> – Explore your inner desires and emotional needs.</li>
+          <li><b>Personal Year Cycle</b> – Learn what opportunities and lessons each year brings.</li>
+          <li><b>Compatibility Numbers</b> – See how your numbers align with partners, friends, and colleagues.</li>
+          <li><b>Name Vibration Analysis</b> – Understand how your name influences your energy and success.</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-----------------------------------------Section3----------------------------------------------------------->
+<section class="why-choose py-5">
+  <div class="container text-center">
+    <h2 class="section-title">Why Choose Our Readings</h2>
+    <p class="section-subtitle">
+      Whether you’re seeking answers about your love life, career, health, or home energy, 
+      our expert guidance combines Vedic wisdom with real-world application.
+    </p>
+
+   <div class="row mt-5 justify-content-center choosebox1">
+  <!-- Box 1 -->
+  <div class="col-12 col-xl-3 mb-4">
+    <div class="choose-box">
+      <p>Accurate and<br> indepth <br/>interpretations.</p>
+    </div>
+  </div>
+
+  <!-- Box 2 -->
+  <div class="col-12 col-xl-3 mb-4">
+    <div class="choose-box">
+      <p>Blend of traditional and<br> modern astrological techniques.</p>
+    </div>
+  </div>
+
+  <!-- Box 3 -->
+  <div class="col-12 col-xl-3 mb-4">
+    <div class="choose-box">
+      <p>Compassionate and<br> confidential<br/> approach</p>
+    </div>
+  </div>
+</div>
+  </div>
+</section>
+  <!------------------------------------Faq---------------------------------------------------->
+<section class="faq-section">
+  <div class="container">
+    <h2 class="text-center mb-4">Frequently <span>Asked Questions?</span></h2>
+    
+    <div class="row justify-content-center mt-5">
+      <div class="col-12 col-md-10 col-lg-10 faqs-accordion ">
+        
+        <div class="accordion accordion-flush a12 " id="accordionFlushExample">
+          <div class="accordion-item ">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                What services does Annup Occult provide?
+
+              </button>
+            </h2>
+            <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+              <div class="accordion-body">
+               Annup Occult offers astrology consultations, horoscope readings, career and finance guidance, relationship compatibility analysis, numerology, and occult solutions designed to bring clarity and balance to life.
+
+
+              </div>
+            </div>
+          </div>
+          
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                Are the consultations confidential?
+
+              </button>
+            </h2>
+            <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+              <div class="accordion-body">
+               Yes. All consultations at Annup Occult are conducted with complete confidentiality, ensuring personal details and discussions remain private and secure.
+
+              </div>
+            </div>
+          </div>
+          
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+               Can astrology help in making career or financial decisions?
+              </button>
+            </h2>
+            <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+              <div class="accordion-body">
+           Yes. Career and finance consultations analyse planetary influences to identify opportunities, challenges, and favourable periods, offering practical guidance for professional and financial growth.
+
+              </div>
+            </div>
+          </div>
+          
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseFour" aria-expanded="false" aria-controls="flush-collapseFour">
+                What is the benefit of numerology and name correction?
+
+              </button>
+            </h2>
+            <div id="flush-collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+              <div class="accordion-body">
+                Numerology reveals the hidden vibrations of numbers that impact destiny. Name correction aligns personal energy with positive cosmic frequencies, enhancing success, relationships, and overall well-being.
+
+              </div>
+            </div>
+          </div>
+        </div> <!-- accordion -->
+        
+      </div>
+    </div>
+  </div>
+</section>
+   <!---------------------------------------------------Footer---------------------------------- -->
+    <!---------------------------------------------------Footer---------------------------------- -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        
+        <!-- Logo & Description -->
+        <div class="col-12 col-xl-5 footer-logo">
+          <img src="./images/logo.png" alt="Logo">
+          <p>
+           Explore horoscope readings, numerology, compatibility analysis, career guidance, and spiritual solutions to align with cosmic energies.
+
+          </p>
+        </div>
+
+        <!-- Navigation -->
+        <div class="col-12 col-xl-2 mt-5">
+          <h5>NAVIGATOR</h5>
+          <ul class="list-unstyled">
+             <li class="mb-2"><a href="#">Home</a></li>
+  <li class="mb-2"><a href="#">About Us</a></li>
+  <li class="mb-2"><a href="#">Services</a></li>
+  <li class="mb-2"><a href="#">Gallery</a></li>
+  <li class="mb-2"><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="col-12 col-xl-3 mt-5">
+          <h5>CONTACT US</h5>
+          <p>Email: <a href="mailto:treecutting37@gmail.com">treecutting37@gmail.com</a></p>
+          <p>Phone: +91 76493 45678</p>
+          <p>43 sector, Gurugram<br>Haryana, 122002</p>
+        </div>
+
+        <!-- Social Icons -->
+        <div class="col-12 col-xl-2 mt-5">
+          <h5>FOLLOW US</h5>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom -->
+      <div class="footer-bottom">
+        © 2025 Astrology | All rights reserved
+      </div>
+    </div>
+  </footer>
+
+  <!--script-->
+
+  <!--bootstrap js-->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+  </body>
+  </html>

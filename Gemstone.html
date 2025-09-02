@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Astrology</title>
+  <!--css-->
+  <link rel="stylesheet" href="./css/Gemstone.css" />
+  <!--boostrap css-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <!--icons-->
+  <link rel="stylesheet" type="text/css"
+    href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" type="text/css"
+    href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!--fonts-->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto+Serif:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:wght@400;500;600;700&display=swap" rel="stylesheet"> -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,&display=swap"
+    rel="stylesheet" /> -->
+
+  <!--swiper-->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg d-none d-xl-block">
+    <div class="container d-flex justify-content-between align-items-center">
+      <!-- Logo -->
+      <a class="navbar-brand " href="./index.html">
+        <img src="./images/logo.png" alt="Logo"  class="logo">
+      </a>
+
+      <!-- Navigation Links -->
+      <div class="collapse navbar-collapse show" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Services
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="./AstrologyReading.html">Astrology Reading</a></li>
+                            <li><a class="dropdown-item" href="./Kundhli.html">Kundli Matching</a></li>
+                            <li><a class="dropdown-item" href="./Vastu.html">Vastu Consultation</a></li>
+                            <li><a class="dropdown-item" href="./Gemstone.html">Gemstone Consultation</a></li>
+                            <li><a class="dropdown-item" href="./Tarot.html">Tarot & Psychic Guidance</a></li>
+                            <li><a class="dropdown-item" href="./Numerology.html">Numerology</a></li>
+          </ul>
+        </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/about.html">E-Pooja</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="/Kundhli.html">Kundli Matching</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/article.html">Articles</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/about.html">About us</a>
+          </li>
+           <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Eng
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Hindi</a></li>
+            <li><a class="dropdown-item" href="#">Telgu</a></li>
+          </ul>
+        </li>
+        </ul>
+      </div>
+
+      <!-- Register Button -->
+     <button class="contact-btn" onclick="window.location.href='contact_us.html'">
+  Contact Us
+</button>
+    </div>
+  </nav>
+  <!-- ----------------For mobile header-------------------- -->
+  <nav class="navbar navbar-expand-lg navbar-dark   d-block d-xl-none">
+    <div class="container d-flex justify-content-between align-items-center">
+
+      <!-- Logo -->
+      <a class="navbar-brand" href="./index.html">
+        <img src="./images/logo.png" alt="Logo" width="50" class="logo">
+      </a>
+
+      <!-- Hamburger Toggle Button (Mobile Only) -->
+      <button class="navbar-toggler d-lg-none bg-dark" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navigation Links (Mobile Only) -->
+      <div class="collapse navbar-collapse d-lg-none" id="navbarNav">
+        <ul class="navbar-nav text-center w-100 px-3">
+          <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Services
+          </a>
+          <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="./AstrologyReading.html">Astrology Reading</a></li>
+                            <li><a class="dropdown-item" href="./Kundhli.html">Kundli Matching</a></li>
+                            <li><a class="dropdown-item" href="./Vastu.html">Vastu Consultation</a></li>
+                            <li><a class="dropdown-item" href="./Gemstone.html">Gemstone Consultation</a></li>
+                            <li><a class="dropdown-item" href="./Tarot.html">Tarot & Psychic Guidance</a></li>
+                            <li><a class="dropdown-item" href="./Numerology.html">Numerology</a></li>
+          </ul>
+        </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/about.html">E-Pooja</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="/Kundhli.html">Kundli Matching</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/article.html">Articles</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/about.html">About us</a>
+          </li>
+           <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Eng
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Hindi</a></li>
+            <li><a class="dropdown-item" href="#">Telgu</a></li>
+          </ul>
+        </li>
+          <li class="nav-item mb-4">
+           <button class="contact-btn" onclick="window.location.href='contact_us.html'">
+ Contact Us
+</button>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+   <!------------------------------------Section1------------------------------------------------------>
+   <section class="gemstone-section">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-12">
+        
+        <!-- Heading -->
+        <h2 class="gemstone-title">Gemstone Consultation</h2>
+        <h5 class="gemstone-subtitle mt-4">Unlocking the Power of Nature’s Crystals</h5>
+        
+        <!-- Content -->
+        <p class="gemstone-text mt-4">
+          Gemstone consultation helps identify the right gemstones to balance planetary influences and enhance positive energies in life. At Annup Occult, each recommendation is based on a detailed birth chart analysis, ensuring that the gemstone aligns with the individual's needs and goals.
+          A Gemstone Consultation helps you choose the right stone based on your birth chart, ensuring it resonates with your energy and supports your goals.<br/>
+          Proper gemstone selection can improve health, attract prosperity, strengthen relationships, and remove obstacles. Guidance includes the right type, weight, and method of wearing gemstones for maximum benefits, ensuring each gem works as a powerful tool for transformation and well-being. This ensures you receive maximum benefits while avoiding any unwanted effects.
+
+        </p>
+       
+      </div>
+    </div>
+  </div>
+</section>
+<!-----------------------------------------Section1-------------------------------------------------------->
+<!-- <div class="container text-center">
+    <h4 class="section-title">Benefits of the Right Gemstone:</h4>
+
+    <div class="circle-container">
+
+     
+      <img src="./images/Group 1017.png" alt="Gemstone">
+
+     
+      <div class="circle-text text-top">Brings Harmony <br> and Balance</div>
+      <div class="circle-text text-bottom">Attracts Wealth <br> and Prosperity</div>
+      <div class="circle-text text-left-top">Removes Negative <br> Influences</div>
+      <div class="circle-text text-left-bottom">Boosts Success <br> and Productivity</div>
+      <div class="circle-text text-right-top">Enhances Health <br> and Well-being</div>
+    </div>
+  </div> -->
+<!-- <div class="container  gemstone-section1">
+  <h4 class="section-title">Benefits of the Right Gemstone:</h4>
+
+  <div class="row text-center">
+    <div class="col-12">
+      <p class="benefit-text">Brings Harmony<br>and Balance</p>
+    </div>
+  </div>
+
+  <div class="row align-items-center ">
+    <div class="col-md-4" style="margin-top: -160px ;">
+      <p class="benefit-text">Removes Negative<br>Influences</p>
+    </div>
+    <div class="col-md-4 position-relative">
+      <div class="circle-img">
+        <img src="./images/Group 1017.png" alt="Gemstone">
+      </div>
+    </div>
+    <div class="col-md-4">
+      <p class="benefit-text">Enhances Health<br>and Well-being</p>
+    </div>
+  </div>
+
+  <div class="row align-items-center">
+    <div class="col-md-4">
+      <p class="benefit-text">Boosts Success<br>and Productivity</p>
+    </div>
+    <div class="col-md-4"></div>
+    <div class="col-md-4">
+      <p class="benefit-text">Attracts Wealth<br>and Prosperity</p>
+    </div>
+  </div>
+
+  <div class="row text-center">
+    <div class="col-12">
+      <p class="benefit-text">Improves<br>Relationships</p>
+    </div>
+  </div>
+</div> -->
+<div class="container gemstone-section1 d-none d-xl-block">
+  <h4 class="section-title">Benefits of the Right Gemstone:</h4>
+
+
+  <div class="row text-center">
+    <div class="col-12">
+      <p class="benefit-text">Brings Harmony<br>and Balance</p>
+    </div>
+  </div>
+
+
+  <div class="row align-items-center">
+    <div class="col-md-1"></div> 
+
+    <div class="col-md-10">
+      <div class="row align-items-center">
+        <div class="col-md-4" style="margin-top: -160px ;">
+          <p class="benefit-text">Removes Negative<br>Influences</p>
+        </div>
+        <div class="col-md-4 position-relative">
+          <div class="circle-img">
+            <img src="./images/Group 1017.png" alt="Gemstone">
+          </div>
+        </div>
+        <div class="col-md-4" style="margin-top: -160px ;">
+          <p class="benefit-text">Enhances Health<br>and Well-being</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-1"></div> <!-- right spacing -->
+  </div>
+
+  <!-- Bottom texts -->
+  <div class="row align-items-center mt-3">
+    <div class="col-md-4" style="margin-top: -160px ;">
+      <p class="benefit-text">Boosts Success<br>and Productivity</p>
+    </div>
+    <div class="col-md-4"></div>
+    <div class="col-md-4" style="margin-top: -160px ;">
+      <p class="benefit-text">Attracts Wealth<br>and Prosperity</p>
+    </div>
+  </div>
+
+  <div class="row text-center ">
+    <div class="col-12">
+      <p class="benefit-text">Improves<br>Relationships</p>
+    </div>
+  </div>
+</div>
+<!-- ---------------------------------------------------- -->
+ <div class="container gemstone-section1 d-lg-none">
+  <h4 class="section-title">Benefits of the Right Gemstone:</h4>
+
+
+  <div class="row text-center">
+    <div class="col-12">
+      <p class="benefit-text">Brings Harmony<br>and Balance</p>
+    </div>
+  </div>
+
+
+  <div class="row align-items-center">
+    <div class="col-xl-1 col-12"></div> 
+
+    <div class="col-12 col-xl-10">
+      <div class="row align-items-center">
+        <!-- <div class="col-md-4">
+          <p class="benefit-text">Removes Negative<br>Influences</p>
+        </div> -->
+        <div class="col-xl-4 col-12 position-relative">
+          <div class="circle-img">
+            <img src="./images/Group 1017.png" alt="Gemstone">
+          </div>
+        </div>
+        <!-- <div class="col-md-4" >
+          <p class="benefit-text">Enhances Health<br>and Well-being</p>
+        </div> -->
+      </div>
+    </div>
+
+    <div class="col-xl-1 col-12"></div> <!-- right spacing -->
+  </div>
+
+  <!-- Bottom texts -->
+  <div class="row align-items-center d-lg-none">
+    <!-- <div class="col-md-4" >
+      <p class="benefit-text">Boosts Success<br>and Productivity</p>
+    </div> -->
+    <div class="col-xl-4 col-12"></div>
+    <!-- <div class="col-md-4" >
+      <p class="benefit-text">Attracts Wealth<br>and Prosperity</p>
+    </div> -->
+  </div>
+
+  <div class="row text-center d-lg-none">
+    <div class="col-xl-12 col-12">
+      <p class="benefit-text">Improves<br>Relationships</p>
+    </div>
+  </div>
+</div>
+  <!-----------------------------------------Section4----------------------------------------------------------->
+<section class="why-choose py-5">
+  <div class="container text-center">
+    <h2 class="section-title">Why Choose Our Readings</h2>
+    <p class="section-subtitle">
+      Gemstone recommendations are based on precise astrological analysis, ensuring authenticity and effectiveness. Each consultation offers personalised guidance to promote prosperity, health, and harmony through ethically sourced, astrologically suitable gemstones.
+
+    </p>
+
+   <div class="row mt-5 justify-content-center choosebox1">
+  <!-- Box 1 -->
+  <div class="col-12 col-xl-3 mb-4">
+    <div class="choose-box">
+      <p>Accurate and<br> indepth <br/>interpretations.</p>
+    </div>
+  </div>
+
+  <!-- Box 2 -->
+  <div class="col-12 col-xl-3 mb-4">
+    <div class="choose-box">
+      <p>Blend of traditional and<br> modern astrological techniques.</p>
+    </div>
+  </div>
+
+  <!-- Box 3 -->
+  <div class="col-12 col-xl-3 mb-4">
+    <div class="choose-box">
+      <p>Compassionate and<br> confidential<br/> approach</p>
+    </div>
+  </div>
+</div>
+  </div>
+</section>
+  <!------------------------------------Faq---------------------------------------------------->
+<section class="faq-section">
+  <div class="container">
+    <h2 class="text-center mb-4">Frequently <span>Asked Questions?</span></h2>
+    
+    <div class="row justify-content-center mt-5">
+      <div class="col-12 col-md-10 col-lg-10 faqs-accordion ">
+        
+        <div class="accordion accordion-flush a12 " id="accordionFlushExample">
+          <div class="accordion-item ">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                What services does Annup Occult provide?
+
+              </button>
+            </h2>
+            <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+              <div class="accordion-body">
+               Annup Occult offers astrology consultations, horoscope readings, career and finance guidance, relationship compatibility analysis, numerology, and occult solutions designed to bring clarity and balance to life.
+
+
+              </div>
+            </div>
+          </div>
+          
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                Are the consultations confidential?
+
+              </button>
+            </h2>
+            <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+              <div class="accordion-body">
+               Yes. All consultations at Annup Occult are conducted with complete confidentiality, ensuring personal details and discussions remain private and secure.
+
+              </div>
+            </div>
+          </div>
+          
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+               Can astrology help in making career or financial decisions?
+              </button>
+            </h2>
+            <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+              <div class="accordion-body">
+           Yes. Career and finance consultations analyse planetary influences to identify opportunities, challenges, and favourable periods, offering practical guidance for professional and financial growth.
+
+              </div>
+            </div>
+          </div>
+          
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#flush-collapseFour" aria-expanded="false" aria-controls="flush-collapseFour">
+                What is the benefit of numerology and name correction?
+
+              </button>
+            </h2>
+            <div id="flush-collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+              <div class="accordion-body">
+                Numerology reveals the hidden vibrations of numbers that impact destiny. Name correction aligns personal energy with positive cosmic frequencies, enhancing success, relationships, and overall well-being.
+
+              </div>
+            </div>
+          </div>
+        </div> <!-- accordion -->
+        
+      </div>
+    </div>
+  </div>
+</section>
+   <!---------------------------------------------------Footer---------------------------------- -->
+    <!---------------------------------------------------Footer---------------------------------- -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        
+        <!-- Logo & Description -->
+        <div class="col-12 col-xl-5 footer-logo">
+          <img src="./images/logo.png" alt="Logo">
+          <p>
+           Explore horoscope readings, numerology, compatibility analysis, career guidance, and spiritual solutions to align with cosmic energies.
+
+          </p>
+        </div>
+
+        <!-- Navigation -->
+        <div class="col-12 col-xl-2 mt-5">
+          <h5>NAVIGATOR</h5>
+          <ul class="list-unstyled">
+             <li class="mb-2"><a href="#">Home</a></li>
+  <li class="mb-2"><a href="#">About Us</a></li>
+  <li class="mb-2"><a href="#">Services</a></li>
+  <li class="mb-2"><a href="#">Gallery</a></li>
+  <li class="mb-2"><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="col-12 col-xl-3 mt-5">
+          <h5>CONTACT US</h5>
+          <p>Email: <a href="mailto:treecutting37@gmail.com">treecutting37@gmail.com</a></p>
+          <p>Phone: +91 76493 45678</p>
+          <p>43 sector, Gurugram<br>Haryana, 122002</p>
+        </div>
+
+        <!-- Social Icons -->
+        <div class="col-12 col-xl-2 mt-5">
+          <h5>FOLLOW US</h5>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom -->
+      <div class="footer-bottom">
+        © 2025 Astrology | All rights reserved
+      </div>
+    </div>
+  </footer>
+
+  <!--script-->
+
+  <!--bootstrap js-->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+  </body>
+  </html>
